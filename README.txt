@@ -1,10 +1,8 @@
 HMIS Physical Verification Tool - Android app (installable web app, works offline)
 
 HOW TO INSTALL ON AN ANDROID PHONE
-1. Upload ALL files and folders in this package (index.html, manifest.webmanifest, sw.js, icons/, lib/) to a web host that uses HTTPS,
-   for example a GitHub repository with GitHub Pages turned on (Settings > Pages > Deploy from branch > main / root).
-2. Open the page link once in Chrome on the phone while online (the app saves itself for offline use during this first visit).
-3. Chrome menu (three dots) > "Install app" / "Add to Home screen". The tool then opens full screen from its own icon, even without internet.
+1. Open the page link once in Chrome on the phone while online (the app saves itself for offline use during this first visit).
+2. Chrome menu (three dots) > "Install app" / "Add to Home screen". The tool then opens full screen from its own icon, even without internet.
 
 USING IT
 - Select district, format type, facility, month; tick up to 10 data items; enter physical register values; Review; Generate Verification Report (PDF).
